@@ -1,0 +1,9 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.lzh.db.config.MybatisPlusAutoConfig,\
+com.lzh.db.config.DateMetaObjectHandler,\
+com.lzh.db.config.LzhDynamicDataSourceAutoConfiguration,\
+com.lzh.db.template.DynamicTransactionTemplate
+
+
+org.springframework.boot.autoconfigure.AutoConfigurationImportFilter=\
+com.lzh.db.config.LzhDynamicDataSourceFilter
